@@ -1,0 +1,61 @@
+/* Brand colors (from the real site’s palette) */
+:root{
+  --ll-yellow: #FDD60C;     /* bright yellow background */
+  --ll-red:    #D03146;     /* primary red */
+}
+
+.ll-red { background-color: var(--ll-red) !important; }
+.ll-red-text { color: var(--ll-red) !important; }
+.ll-red-text-2 { color: #c42c40 !important; } /* subtle variant */
+
+.navbar .nav-link { font-weight: 600; letter-spacing: .02em; }
+.navbar .nav-link:hover { color: #fff !important; }
+
+/* HERO */
+.ll-hero{
+  background: var(--ll-yellow);
+  min-height: 560px;
+}
+
+.ll-body-text{
+  max-width: 40ch;
+  font-size: 1.05rem;
+}
+
+
+.dot{
+  width: 10px; height: 10px; border-radius: 999px;
+  background: #fff6; display: inline-block;
+}
+.dot.active{ background: #fff; }
+
+
+.plate{
+  z-index: 2;
+  display:block;
+  margin-inline: auto;
+}
+
+
+.sunburst{
+  position: absolute;
+  inset: -10% -10% -10% 10%;
+  z-index: 1;
+  background:
+
+    repeating-conic-gradient(#fff 0 6deg, transparent 6deg 20deg);
+  border-radius: 50%;
+  opacity: .9;
+
+  -webkit-mask: radial-gradient(circle at 60% 50%, transparent 0 36%, #000 38%);
+          mask: radial-gradient(circle at 60% 50%, transparent 0 36%, #000 38%);
+}
+
+.btn-ll-red{
+  --bs-btn-bg: var(--ll-red);
+  --bs-btn-border-color: var(--ll-red);
+  --bs-btn-hover-bg: #b6283a;
+  --bs-btn-hover-border-color: #b6283a;
+  --bs-btn-color: #fff;
+  border-radius: .25rem;
+}
